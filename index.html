@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6fc">
+  <meta name="description" content="Get to know Jennifer Maame Efua Aggrey - Donkoh, also known as Jennie or Jern.">
+  <title>Jennie | A little about me</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --purple: #7650bb;
+      --purple-dark: #4b317e;
+      --purple-pale: #eee8f8;
+      --sea: #64c6ca;
+      --sea-dark: #237b84;
+      --ink: #211d29;
+      --muted: #716b79;
+      --paper: #fff;
+      --background: #f8f6fc;
+      --radius: 22px;
+      --shadow: 0 18px 50px rgb(52 34 80 / 9%);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-header {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 22px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--purple-dark);
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+    }
+
+    .site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 26px;
+    }
+
+    .site-nav a {
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus-visible {
+      color: var(--purple);
+    }
+
+    main {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 480px;
+      padding: clamp(32px, 7vw, 78px);
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      align-items: center;
+      gap: clamp(32px, 7vw, 82px);
+      border-radius: 30px;
+      background: var(--purple-pale);
+    }
+
+    .hero::before,
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      content: "";
+      border-radius: 50%;
+    }
+
+    .hero::before {
+      width: 300px;
+      height: 300px;
+      right: -100px;
+      top: -145px;
+      background: rgb(100 198 202 / 25%);
+    }
+
+    .hero::after {
+      width: 180px;
+      height: 180px;
+      left: 44%;
+      bottom: -120px;
+      background: rgb(118 80 187 / 10%);
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--purple);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 650px;
+      margin-bottom: 18px;
+      font-size: clamp(2.4rem, 5vw, 4.5rem);
+      line-height: 1.08;
+      letter-spacing: -0.055em;
+    }
+
+    h1 span {
+      color: var(--purple);
+    }
+
+    .hero-copy {
+      max-width: 520px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--purple);
+      color: var(--paper);
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform 160ms ease, background 160ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translateY(-2px);
+      background: var(--purple-dark);
+    }
+
+    .portrait-wrap {
+      position: relative;
+      width: min(100%, 300px);
+      aspect-ratio: 4 / 5;
+      justify-self: center;
+    }
+
+    .portrait-wrap::before {
+      position: absolute;
+      inset: 14px -14px -14px 14px;
+      border: 2px solid var(--sea);
+      border-radius: 48% 48% 24px 24px;
+      content: "";
+    }
+
+    .portrait {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: block;
+      border: 7px solid var(--paper);
+      border-radius: 48% 48% 24px 24px;
+      background: linear-gradient(145deg, #d6cbeb, #a4dadd);
+      box-shadow: var(--shadow);
+      object-fit: cover;
+    }
+
+    section {
+      padding: clamp(64px, 9vw, 104px) 0 0;
+      scroll-margin-top: 24px;
+    }
+
+    .section-heading {
+      max-width: 650px;
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+
+    .section-intro {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .about-card {
+      padding: clamp(26px, 5vw, 44px);
+      border: 1px solid rgb(118 80 187 / 10%);
+      border-radius: var(--radius);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .about-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .nickname {
+      display: inline-block;
+      margin: 7px 5px 0 0;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--purple-pale);
+      color: var(--purple-dark);
+      font-size: 0.9rem;
+      font-weight: 750;
+    }
+
+    .nickname.bestie {
+      background: #e3f5f4;
+      color: var(--sea-dark);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      margin: 0;
+      border-radius: var(--radius);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      display: block;
+      background: linear-gradient(135deg, #e5dcf4, #ccebed);
+      object-fit: cover;
+      transition: transform 220ms ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.035);
+    }
+
+    .gallery-item figcaption {
+      padding: 13px 17px 16px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 650;
+    }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .contact-link {
+      min-width: 0;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      border: 1px solid rgb(118 80 187 / 10%);
+      border-radius: 17px;
+      background: var(--paper);
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgb(52 34 80 / 5%);
+      transition: transform 160ms ease, border-color 160ms ease;
+    }
+
+    .contact-link:hover,
+    .contact-link:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--sea);
+    }
+
+    .contact-label {
+      color: var(--purple);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .contact-value {
+      overflow-wrap: anywhere;
+      font-weight: 700;
+    }
+
+    .contact-note {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      width: min(1120px, calc(100% - 48px));
+      margin: 80px auto 0;
+      padding: 24px 0 32px;
+      border-top: 1px solid rgb(75 49 126 / 12%);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        min-height: 0;
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .hero-copy {
+        max-width: 600px;
+      }
+
+      .portrait-wrap {
+        width: min(70%, 260px);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .site-header,
+      main,
+      footer {
+        width: min(100% - 32px, 1120px);
+      }
+
+      .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .site-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 34px 25px 40px;
+        border-radius: 24px;
+      }
+
+      .hero-copy {
+        font-size: 1rem;
+      }
+
+      .gallery-grid,
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        gap: 15px;
+      }
+
+      footer {
+        margin-top: 64px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Jennie, back to top">Jennie<span aria-hidden="true">.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">A little corner of the internet</p>
+        <h1 id="hero-title">Hi, I’m <span>Jennifer</span>.</h1>
+        <p class="hero-copy">Welcome to my little space online. I’m Jennifer Maame Efua Aggrey - Donkoh, but you can call me Jennie or Jern.</p>
+        <a class="button" href="#about">Get to know me</a>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="me.jpg" alt="A portrait of Jennifer Maame Efua Aggrey - Donkoh">
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">A bit about me</p>
+        <h2 id="about-title">The names my people call me</h2>
+        <p class="section-intro">Some names just feel like home.</p>
+      </div>
+      <div class="about-card">
+        <p>My full name is Jennifer Maame Efua Aggrey - Donkoh. My friends call me Jennie or Jern, and my bestie calls me Jern too.</p>
+        <div aria-label="My nicknames">
+          <span class="nickname">Jennie</span>
+          <span class="nickname">Jern</span>
+          <span class="nickname bestie">Bestie’s name for me: Jern</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <p class="eyebrow">Little moments</p>
+        <h2 id="gallery-title">A few favorite photos</h2>
+        <p class="section-intro">A small collection of moments worth keeping.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="photo1.jpg" alt="Jennifer smiling for a photo" loading="lazy">
+          <figcaption>A favorite moment</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="photo2.jpg" alt="Jennifer enjoying a day out" loading="lazy">
+          <figcaption>Out and about</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="photo3.jpg" alt="A happy memory with Jennifer" loading="lazy">
+          <figcaption>One to remember</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="eyebrow">Say hello</p>
+        <h2 id="contact-title">Let’s keep in touch</h2>
+        <p class="section-intro">Find me on social media or reach out directly.</p>
+      </div>
+      <div class="contact-card">
+        <a class="contact-link" href="mailto:jaggreydonkoh@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">jaggreydonkoh@gmail.com</span>
+        </a>
+        <a class="contact-link" href="https://wa.me/233549541396">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">0549541396</span>
+        </a>
+        <a class="contact-link" href="https://www.instagram.com/jern_jennifer/" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@jern_jennifer</span>
+        </a>
+        <a class="contact-link" href="https://www.snapchat.com/add/jernnn6" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Snapchat</span>
+          <span class="contact-value">jernnn6</span>
+        </a>
+      </div>
+      <p class="contact-note">Replace the example email with your own details.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with a little purple, a little sea blue, and lots of love · Jennifer Maame Efua Aggrey - Donkoh</p>
+  </footer>
+</body>
+</html>
