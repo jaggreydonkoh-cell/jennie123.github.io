@@ -3,23 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f6fc">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Get to know Jennifer Maame Efua Aggrey - Donkoh, also known as Jennie or Jern.">
   <title>Jennie | A little about me</title>
   <style>
     :root {
       color-scheme: light;
-      --purple: #7650bb;
-      --purple-dark: #4b317e;
-      --purple-pale: #eee8f8;
-      --sea: #64c6ca;
-      --sea-dark: #237b84;
-      --ink: #211d29;
-      --muted: #716b79;
+      --purple: #800080;
+      --sea: #40e0d0;
+      --ink: #000;
       --paper: #fff;
-      --background: #f8f6fc;
       --radius: 22px;
-      --shadow: 0 18px 50px rgb(52 34 80 / 9%);
+      --shadow: 0 18px 50px rgb(0 0 0 / 12%);
     }
 
     * {
@@ -32,7 +27,7 @@
 
     body {
       margin: 0;
-      background: var(--background);
+      background: var(--paper);
       color: var(--ink);
       font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
       line-height: 1.65;
@@ -53,7 +48,7 @@
     }
 
     .brand {
-      color: var(--purple-dark);
+      color: var(--ink);
       font-size: 1.15rem;
       font-weight: 800;
       letter-spacing: 0.02em;
@@ -67,7 +62,7 @@
     }
 
     .site-nav a {
-      color: var(--muted);
+      color: var(--ink);
       font-size: 0.92rem;
       font-weight: 650;
       text-decoration: none;
@@ -84,8 +79,6 @@
     }
 
     .hero {
-      position: relative;
-      isolation: isolate;
       overflow: hidden;
       min-height: 480px;
       padding: clamp(32px, 7vw, 78px);
@@ -94,31 +87,7 @@
       align-items: center;
       gap: clamp(32px, 7vw, 82px);
       border-radius: 30px;
-      background: var(--purple-pale);
-    }
-
-    .hero::before,
-    .hero::after {
-      position: absolute;
-      z-index: -1;
-      content: "";
-      border-radius: 50%;
-    }
-
-    .hero::before {
-      width: 300px;
-      height: 300px;
-      right: -100px;
-      top: -145px;
-      background: rgb(100 198 202 / 25%);
-    }
-
-    .hero::after {
-      width: 180px;
-      height: 180px;
-      left: 44%;
-      bottom: -120px;
-      background: rgb(118 80 187 / 10%);
+      background: linear-gradient(120deg, var(--purple), var(--sea));
     }
 
     .eyebrow {
@@ -148,10 +117,17 @@
       color: var(--purple);
     }
 
+    .hero-content {
+      padding: clamp(24px, 4vw, 40px);
+      border-radius: var(--radius);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
     .hero-copy {
       max-width: 520px;
       margin-bottom: 28px;
-      color: var(--muted);
+      color: var(--ink);
       font-size: 1.08rem;
     }
 
@@ -173,7 +149,7 @@
     .button:hover,
     .button:focus-visible {
       transform: translateY(-2px);
-      background: var(--purple-dark);
+      background: var(--ink);
     }
 
     .portrait-wrap {
@@ -198,7 +174,7 @@
       display: block;
       border: 7px solid var(--paper);
       border-radius: 48% 48% 24px 24px;
-      background: linear-gradient(145deg, #d6cbeb, #a4dadd);
+      background: linear-gradient(145deg, var(--purple), var(--sea));
       box-shadow: var(--shadow);
       object-fit: cover;
     }
@@ -222,12 +198,12 @@
 
     .section-intro {
       margin-bottom: 0;
-      color: var(--muted);
+      color: var(--ink);
     }
 
     .about-card {
       padding: clamp(26px, 5vw, 44px);
-      border: 1px solid rgb(118 80 187 / 10%);
+      border: 1px solid var(--sea);
       border-radius: var(--radius);
       background: var(--paper);
       box-shadow: var(--shadow);
@@ -241,16 +217,16 @@
       display: inline-block;
       margin: 7px 5px 0 0;
       padding: 6px 12px;
+      border: 1px solid var(--purple);
       border-radius: 999px;
-      background: var(--purple-pale);
-      color: var(--purple-dark);
+      background: var(--paper);
+      color: var(--ink);
       font-size: 0.9rem;
       font-weight: 750;
     }
 
     .nickname.bestie {
-      background: #e3f5f4;
-      color: var(--sea-dark);
+      border-color: var(--sea);
     }
 
     .gallery-grid {
@@ -264,6 +240,7 @@
       margin: 0;
       border-radius: var(--radius);
       background: var(--paper);
+      border: 1px solid var(--sea);
       box-shadow: var(--shadow);
     }
 
@@ -271,7 +248,7 @@
       width: 100%;
       aspect-ratio: 4 / 3;
       display: block;
-      background: linear-gradient(135deg, #e5dcf4, #ccebed);
+      background: linear-gradient(135deg, var(--purple), var(--sea));
       object-fit: cover;
       transition: transform 220ms ease;
     }
@@ -282,7 +259,7 @@
 
     .gallery-item figcaption {
       padding: 13px 17px 16px;
-      color: var(--muted);
+      color: var(--ink);
       font-size: 0.9rem;
       font-weight: 650;
     }
@@ -299,11 +276,11 @@
       display: flex;
       flex-direction: column;
       gap: 4px;
-      border: 1px solid rgb(118 80 187 / 10%);
+      border: 1px solid var(--sea);
       border-radius: 17px;
       background: var(--paper);
       text-decoration: none;
-      box-shadow: 0 10px 28px rgb(52 34 80 / 5%);
+      box-shadow: 0 10px 28px rgb(0 0 0 / 8%);
       transition: transform 160ms ease, border-color 160ms ease;
     }
 
@@ -328,7 +305,7 @@
 
     .contact-note {
       margin: 16px 0 0;
-      color: var(--muted);
+      color: var(--ink);
       font-size: 0.9rem;
     }
 
@@ -336,8 +313,8 @@
       width: min(1120px, calc(100% - 48px));
       margin: 80px auto 0;
       padding: 24px 0 32px;
-      border-top: 1px solid rgb(75 49 126 / 12%);
-      color: var(--muted);
+      border-top: 1px solid var(--sea);
+      color: var(--ink);
       font-size: 0.88rem;
       text-align: center;
     }
@@ -422,10 +399,10 @@
 
   <main>
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div>
+      <div class="hero-content">
         <p class="eyebrow">A little corner of the internet</p>
         <h1 id="hero-title">Hi, I’m <span>Jennifer</span>.</h1>
-        <p class="hero-copy">Welcome to my little space online. I’m Jennifer Maame Efua Aggrey - Donkoh, but you can call me Jennie or Jern.</p>
+        <p class="hero-copy">I’m Jennifer Maame Efua Aggrey - Donkoh, a Cape Coast girl, University of Cape Coast student, foodie, and lover of a good story. Welcome to my little space online!</p>
         <a class="button" href="#about">Get to know me</a>
       </div>
       <div class="portrait-wrap">
@@ -436,15 +413,17 @@
     <section id="about" aria-labelledby="about-title">
       <div class="section-heading">
         <p class="eyebrow">A bit about me</p>
-        <h2 id="about-title">The names my people call me</h2>
-        <p class="section-intro">Some names just feel like home.</p>
+        <h2 id="about-title">A little about me</h2>
+        <p class="section-intro">Student life, good food, and stories worth staying up for.</p>
       </div>
       <div class="about-card">
-        <p>My full name is Jennifer Maame Efua Aggrey - Donkoh. My friends call me Jennie or Jern, and my bestie calls me Jern too.</p>
+        <p>My name is Jennifer Maame Efua Aggrey - Donkoh. I live in Cape Coast with my family and I’m currently pursuing a BSc in Information Technology at the University of Cape Coast.</p>
+        <p>My bestie calls me Jern, while my friends call me Jennie or Jenny. I love watching movies and shows, especially Chinese dramas, American series, and horror movies. I also love cooking and food—my friends call me a foodie for a reason!</p>
+        <p>I’m a lovely, friendly person who’s fun to be around, and I’m always up for an exciting time.</p>
         <div aria-label="My nicknames">
           <span class="nickname">Jennie</span>
-          <span class="nickname">Jern</span>
-          <span class="nickname bestie">Bestie’s name for me: Jern</span>
+          <span class="nickname">Jenny</span>
+          <span class="nickname bestie">Jern</span>
         </div>
       </div>
     </section>
@@ -453,20 +432,24 @@
       <div class="section-heading">
         <p class="eyebrow">Little moments</p>
         <h2 id="gallery-title">A few favorite photos</h2>
-        <p class="section-intro">A small collection of moments worth keeping.</p>
+        <p class="section-intro">A few favorite snapshots.</p>
       </div>
       <div class="gallery-grid">
         <figure class="gallery-item">
-          <img src="photo1.jpg" alt="Jennifer smiling for a photo" loading="lazy">
+          <img src="photo1.jpg" alt="Jennifer, photo 1" loading="lazy">
           <figcaption>A favorite moment</figcaption>
         </figure>
         <figure class="gallery-item">
-          <img src="photo2.jpg" alt="Jennifer enjoying a day out" loading="lazy">
+          <img src="photo2.jpg" alt="Jennifer, photo 2" loading="lazy">
           <figcaption>Out and about</figcaption>
         </figure>
         <figure class="gallery-item">
-          <img src="photo3.jpg" alt="A happy memory with Jennifer" loading="lazy">
+          <img src="photo3.jpg" alt="Jennifer, photo 3" loading="lazy">
           <figcaption>One to remember</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="photo4.jpg" alt="Jennifer, photo 4" loading="lazy">
+          <figcaption>Another lovely memory</figcaption>
         </figure>
       </div>
     </section>
@@ -495,12 +478,12 @@
           <span class="contact-value">jernnn6</span>
         </a>
       </div>
-      <p class="contact-note">Replace the example email with your own details.</p>
+      <p class="contact-note">I’d love to hear from you—send me a message anytime.</p>
     </section>
   </main>
 
   <footer>
-    <p>Made with a little purple, a little sea blue, and lots of love · Jennifer Maame Efua Aggrey - Donkoh</p>
+    <p>© 2026 Jennifer Maame Efua Aggrey - Donkoh</p>
   </footer>
 </body>
 </html>
